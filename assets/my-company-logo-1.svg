@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-label="CIRCOFI Technology logo">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#9bff4d"/>
+      <stop offset="0.5" stop-color="#42d868"/>
+      <stop offset="1" stop-color="#0f7b3c"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0b163f"/>
+      <stop offset="1" stop-color="#1c2f6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="220" rx="26" fill="#f4f6fb"/>
+  <g transform="translate(30 25)">
+    <circle cx="85" cy="85" r="70" fill="none" stroke="url(#ringGrad)" stroke-width="20"/>
+    <path d="M85 15a70 70 0 0 1 70 70" fill="none" stroke="#c8ff95" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(190 55)">
+    <text x="0" y="70" font-family="'Poppins', 'Inter', sans-serif" font-size="72" font-weight="700" fill="url(#textGrad)">CIRCOFI</text>
+    <text x="4" y="120" font-family="'Poppins', 'Inter', sans-serif" font-size="32" letter-spacing="6" fill="#5367a8">TECHNOLOGY</text>
+  </g>
+</svg>
